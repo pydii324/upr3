@@ -1,0 +1,17 @@
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\upr3.exe
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\upr3.deps.json
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\upr3.runtimeconfig.json
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\upr3.dll
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\upr3.pdb
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\bin\Debug\net10.0\HtmlAgilityPack.dll
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.csproj.AssemblyReference.cache
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.AssemblyInfoInputs.cache
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.AssemblyInfo.cs
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.csproj.CoreCompileInputs.cache
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.csproj.Up2Date
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.dll
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\refint\upr3.dll
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.pdb
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\upr3.genruntimeconfig.cache
+C:\Users\pydi-pc\RiderProjects\upr3\upr3\obj\Debug\net10.0\ref\upr3.dll

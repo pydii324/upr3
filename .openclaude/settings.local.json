@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.timeanddate.com)",
+      "WebFetch(domain:www.mediapool.bg)",
+      "Bash(dotnet build:*)",
+      "Bash(printf '0:*)",
+      "Bash(dotnet run:*)",
+      "Bash(printf '1:*)",
+      "Bash(printf '3:*)",
+      "Bash(python:*)",
+      "Bash(curl -L -A \"Mozilla/5.0\" -s \"https://www.mediapool.bg/\")",
+      "Bash(powershell -NoProfile -Command \"$ProgressPreference='SilentlyContinue'; $r = Invoke-WebRequest -Uri 'https://www.mediapool.bg/' -Headers @{'User-Agent'='Mozilla/5.0'}; $html = $r.Content; Write-Output \\('LEN=' + $html.Length\\); Write-Output \\('ARTICLE=' + \\([regex]::Matches\\($html,'<article'\\).Count\\)\\); Write-Output \\('LI=' + \\([regex]::Matches\\($html,'<li'\\).Count\\)\\); Write-Output \\('H3=' + \\([regex]::Matches\\($html,'<h3'\\).Count\\)\\); Write-Output \\('TIME=' + \\([regex]::Matches\\($html,'<time'\\).Count\\)\\); Write-Output \\('NEWS=' + \\([regex]::Matches\\($html,'-news'\\).Count\\)\\); $m = [regex]::Match\\($html,'.{0,250}-news.{0,250}','Singleline'\\); if \\($m.Success\\) { Write-Output $m.Value } else { Write-Output 'NO_MATCH' }\")",
+      "Bash(powershell -NoProfile -Command \"$ProgressPreference='SilentlyContinue'; $r = Invoke-WebRequest -Uri 'https://www.mediapool.bg/' -Headers @{'User-Agent'='Mozilla/5.0'}; $html = $r.Content; $matches = [regex]::Matches\\($html,'href=\\\\\"[^\\\\\"]*news[^\\\\\"]*\\\\\"'\\); $matches | Select-Object -First 10 | ForEach-Object { $_.Value }\")",
+      "Bash(powershell -NoProfile -Command '$r = Invoke-WebRequest -Uri \"https://www.mediapool.bg/\" -Headers @{\"User-Agent\"=\"Mozilla/5.0\"}; $html = $r.Content; [regex]::Matches\\($html, \"href=\\\\\"[^\\\\\"]+\\\\\"\"\\) | Select-Object -First 40 | ForEach-Object { $_.Value }')",
+      "Bash(node:*)",
+      "Bash(printf '3\\\\n0\\\\n')"
+    ]
+  }
+}
